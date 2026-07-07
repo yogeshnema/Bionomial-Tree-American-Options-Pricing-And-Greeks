@@ -1,0 +1,81 @@
+digraph BinomialTree {
+rankdir=LR;
+node [shape=box, fontname="Arial"];
+{ rank=same; N_0_0; }
+N_0_0 [label="S=30.00\nOp=2.71"];
+{ rank=same; N_0_1; N_1_1; }
+N_0_1 [label="S=32.71\nOp=4.23"];
+N_1_1 [label="S=27.51\nOp=1.23"];
+{ rank=same; N_0_2; N_1_2; N_2_2; }
+N_0_2 [label="S=35.67\nOp=6.37"];
+N_1_2 [label="S=30.00\nOp=2.14"];
+N_2_2 [label="S=25.23\nOp=0.34"];
+{ rank=same; N_0_3; N_1_3; N_2_3; N_3_3; }
+N_0_3 [label="S=38.90\nOp=9.20"];
+N_1_3 [label="S=32.71\nOp=3.61"];
+N_2_3 [label="S=27.51\nOp=0.69"];
+N_3_3 [label="S=23.14\nOp=0.00"];
+{ rank=same; N_0_4; N_1_4; N_2_4; N_3_4; N_4_4; }
+N_0_4 [label="S=42.42\nOp=12.62"];
+N_1_4 [label="S=35.67\nOp=5.87"];
+N_2_4 [label="S=30.00\nOp=1.40"];
+N_3_4 [label="S=25.23\nOp=0.00"];
+N_4_4 [label="S=21.22\nOp=0.00"];
+{ rank=same; N_0_5; N_1_5; N_2_5; N_3_5; N_4_5; N_5_5; }
+N_0_5 [label="S=46.26\nOp=16.36"];
+N_1_5 [label="S=38.90\nOp=9.00"];
+N_2_5 [label="S=32.71\nOp=2.81"];
+N_3_5 [label="S=27.51\nOp=0.00"];
+N_4_5 [label="S=23.14\nOp=0.00"];
+N_5_5 [label="S=19.46\nOp=0.00"];
+{ rank=same; N_0_6; N_1_6; N_2_6; N_3_6; N_4_6; N_5_6; N_6_6; }
+N_0_6 [label="S=50.44\nOp=20.44"];
+N_1_6 [label="S=42.42\nOp=12.42"];
+N_2_6 [label="S=35.67\nOp=5.67"];
+N_3_6 [label="S=30.00\nOp=0.00"];
+N_4_6 [label="S=25.23\nOp=0.00"];
+N_5_6 [label="S=21.22\nOp=0.00"];
+N_6_6 [label="S=17.84\nOp=0.00"];
+N_0_0 -> N_0_1 [label="up"];
+N_0_0 -> N_1_1 [label="down"];
+N_0_1 -> N_0_2 [label="up"];
+N_0_1 -> N_1_2 [label="down"];
+N_1_1 -> N_1_2 [label="up"];
+N_1_1 -> N_2_2 [label="down"];
+N_0_2 -> N_0_3 [label="up"];
+N_0_2 -> N_1_3 [label="down"];
+N_1_2 -> N_1_3 [label="up"];
+N_1_2 -> N_2_3 [label="down"];
+N_2_2 -> N_2_3 [label="up"];
+N_2_2 -> N_3_3 [label="down"];
+N_0_3 -> N_0_4 [label="up"];
+N_0_3 -> N_1_4 [label="down"];
+N_1_3 -> N_1_4 [label="up"];
+N_1_3 -> N_2_4 [label="down"];
+N_2_3 -> N_2_4 [label="up"];
+N_2_3 -> N_3_4 [label="down"];
+N_3_3 -> N_3_4 [label="up"];
+N_3_3 -> N_4_4 [label="down"];
+N_0_4 -> N_0_5 [label="up"];
+N_0_4 -> N_1_5 [label="down"];
+N_1_4 -> N_1_5 [label="up"];
+N_1_4 -> N_2_5 [label="down"];
+N_2_4 -> N_2_5 [label="up"];
+N_2_4 -> N_3_5 [label="down"];
+N_3_4 -> N_3_5 [label="up"];
+N_3_4 -> N_4_5 [label="down"];
+N_4_4 -> N_4_5 [label="up"];
+N_4_4 -> N_5_5 [label="down"];
+N_0_5 -> N_0_6 [label="up"];
+N_0_5 -> N_1_6 [label="down"];
+N_1_5 -> N_1_6 [label="up"];
+N_1_5 -> N_2_6 [label="down"];
+N_2_5 -> N_2_6 [label="up"];
+N_2_5 -> N_3_6 [label="down"];
+N_3_5 -> N_3_6 [label="up"];
+N_3_5 -> N_4_6 [label="down"];
+N_4_5 -> N_4_6 [label="up"];
+N_4_5 -> N_5_6 [label="down"];
+N_5_5 -> N_5_6 [label="up"];
+N_5_5 -> N_6_6 [label="down"];
+}
